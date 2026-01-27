@@ -1,0 +1,76 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Environment variables (SENSITIVE - never commit!)
+.env
+.env.local
+.env.development
+.env.production
+.env*.local
+server/.env
+client/.env
+backend/.env
+frontend/.env
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Debug files
+.cursor/debug.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+.tmp/
+.temp/
+
+# Database files (local SQLite, etc.)
+*.sqlite
+*.sqlite3
+*.db
+
+# Drizzle migrations (if you want to keep them, remove this line)
+# drizzle/
+
+# Misc
+.cache/
+.parcel-cache/

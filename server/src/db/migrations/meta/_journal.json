@@ -1,0 +1,41 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1768033290285,
+      "tag": "0000_mighty_luke_cage",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1768033462469,
+      "tag": "0001_lazy_scarlet_spider",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1768033770770,
+      "tag": "0002_fluffy_swarm",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1769040000000,
+      "tag": "0003_fraud_and_verification",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1769126400000,
+      "tag": "0004_wallet_ledger_and_payment_methods",
+      "breakpoints": true
+    }
+  ]
+}
